@@ -1,0 +1,86 @@
+@import url("students.css");
+
+.chart-container {
+    width: 320px;
+    height: 320px;
+    margin: 20px auto;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#attendanceChart {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.charts-wrapper {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.chart-container {
+    width: 350px;
+    height: 320px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#attendanceChart,
+#attendanceBarChart {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.dark-btn {
+    background: #2c3e50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.dark-btn:hover {
+    background: #34495e;
+}
+
+/* ================= DARK MODE ================= */
+body.dark-mode {
+    background: #1e1e2f;
+    color: #ffffff;
+}
+
+body.dark-mode .main-content {
+    background: #2a2a40;
+}
+
+body.dark-mode .chart-container,
+body.dark-mode table,
+body.dark-mode .summary-card {
+    background: #33334d;
+    color: #ffffff;
+}
+
+body.dark-mode table th {
+    background: #444466;
+}
+
+body.dark-mode table td {
+    border-color: #555577;
+}
